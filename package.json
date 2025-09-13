@@ -1,0 +1,22 @@
+{
+  "name": "@sr/market-client",
+  "version": "1.0.0",
+  "description": "front-end app for market-app",
+  "main": "index.js",
+  "scripts": {
+    "test": "build-tasks test --exit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satishraj23/market-client.git"
+  },
+  "keywords": [
+    "front-end"
+  ],
+  "author": "Satish Raj",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/satishraj23/market-client/issues"
+  },
+  "homepage": "https://github.com/satishraj23/market-client#readme"
+}
